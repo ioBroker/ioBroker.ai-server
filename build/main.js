@@ -50,6 +50,7 @@ var import_pending_results = require("./lib/pending-results");
 var import_queue = require("./lib/queue");
 var import_requests = require("./lib/requests");
 var import_usage = require("./lib/usage");
+var import_usedResources = require("./lib/usedResources");
 var _client, _connected, _unloading, _retryTimer, _monitorTimer, _monitorRunning, _subscribed, _models, _refreshQueue, _pulling, _queue, _pendingChats, _status, _version, _stateChats, _lastUsed, _lastCleanup, _keepLoadedPaused, _keepLoadedRetryAt, _AiServer_instances, handleCommand_fn, requestTimeoutMs_fn, modelBackend_fn, getBaseUrl_fn, endpointInfo_fn, checkDocker_fn, waitForOllama_fn, onConnected_fn, monitor_fn, onDisconnected_fn, stopMonitor_fn, requireClient_fn, refreshModels_fn, syncModels_fn, updateLoaded_fn, findModelId_fn, markUsed_fn, noteUse_fn, deleteModel_fn, deleteUnusedModels_fn, setLoaded_fn, keptModel_fn, keepDefaultLoaded_fn, ensureDefaultModel_fn, startPull_fn, pull_fn, requestDefaults_fn, chat_fn, chatAnswer_fn, generate_fn, runRequest_fn, chatFromStates_fn, onQueueChange_fn, loadedModels_fn, setStatus_fn, setError_fn, reportError_fn;
 const RETRY_MIN_MS = 2e3;
 const RETRY_MAX_MS = 3e4;
@@ -156,6 +157,10 @@ class AiServer extends utils.Adapter {
         await __privateMethod(this, _AiServer_instances, setError_fn).call(this, dockerError);
         return;
       }
+      void (0, import_usedResources.registerUsedResource)(this, "tcpPort", {
+        port: Number(this.config.port) || 11434,
+        bind: this.config.bind || "127.0.0.1"
+      });
     }
     __privateSet(this, _client, new import_ollama_client.OllamaClient({
       baseUrl,
