@@ -486,6 +486,7 @@ with ROCm, or an Ollama installed directly on the host with the backend "Externa
 -->
 ### **WORK IN PROGRESS**
 * (GermanBluefox) the npm package no longer contains the build manifest of Vite (`admin/custom/.vite`)
+* (GermanBluefox) The port of the Ollama container is reported to js-controller 8, which warns when a port is used twice. With an external Ollama server no port is listed as used any more
 
 ### 0.1.1 (2026-11-04)
 * (GermanBluefox) the package is published by GitHub Actions with npm provenance (trusted publishing), no functional

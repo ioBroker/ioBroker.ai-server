@@ -30,6 +30,7 @@ import {
     toMetrics,
 } from './lib/requests';
 import { findUnusedModels, LAST_USED_RESOLUTION_MS } from './lib/usage';
+import { registerUsedResource } from './lib/usedResources';
 
 /** First and maximal delay between two attempts to reach Ollama */
 const RETRY_MIN_MS = 2_000;
@@ -170,6 +171,11 @@ class AiServer extends utils.Adapter {
                 await this.#setError(dockerError);
                 return;
             }
+            // plugin-docker publishes the port of the container on the host, with the defaults of docker-compose.yaml
+            void registerUsedResource(this, 'tcpPort', {
+                port: Number(this.config.port) || 11434,
+                bind: this.config.bind || '127.0.0.1',
+            });
         }
 
         this.#client = new OllamaClient({
