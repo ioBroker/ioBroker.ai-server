@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "ai-server",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "news": {
+            "0.1.2": {
+                "en": "the npm package no longer contains the build manifest of Vite (`admin/custom/.vite`)\nThe port of the Ollama container is reported to js-controller 8, which warns when a port is used twice. With an external Ollama server no port is listed as used any more",
+                "de": "Das npm-Paket enthält das Build-Manifest von Vite nicht mehr (`admin/custom/.vite`)\nDer Port des Ollama-Containers wird an js-controller 8 gemeldet, der warnt, wenn ein Port doppelt benutzt wird. Mit einem externen Ollama-Server wird kein Port mehr als benutzt gelistet",
+                "ru": "пакет npm больше не содержит манифест сборки Vite (`admin/custom/.vite`)\nПорт контейнера Ollama сообщается в js-controller 8, который предупреждает, если порт используется дважды. На внешнем сервере Ollama ни один порт больше не указан как используемый",
+                "pt": "o pacote npm não contém mais o manifesto de build do Vite (`admin/custom/.vite`)\nA porta do contêiner Ollama é reportada ao js-controller 8, que avisa quando uma porta é usada duas vezes. Com um servidor Ollama externo, nenhuma porta é mais listada como usada",
+                "nl": "het npm-pakket bevat niet langer het buildmanifest van Vite (`admin/custom/.vite`)\nDe poort van de Ollama-container wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt. Met een externe Ollama-server wordt geen enkele poort meer als gebruikt vermeld",
+                "fr": "le package npm ne contient plus le manifeste de build de Vite (`admin/custom/.vite`)\nLe port du conteneur Ollama est signalé à js-controller 8, qui avertit en cas de double utilisation. Avec un serveur Ollama externe, aucun port n'est plus indiqué comme utilisé",
+                "it": "il pacchetto npm non contiene più il build manifest di Vite (`admin/custom/.vite`)\nLa porta del container Ollama è segnalata a js-controller 8, che avvisa se una porta è usata due volte. Con un server Ollama esterno nessuna porta è più elencata come usata",
+                "es": "el paquete npm ya no contiene el manifiesto de compilación de Vite (`admin/custom/.vite`)\nEl puerto del contenedor Ollama se envía al js-controller 8, que avisa cuando un puerto se usa dos veces. Con un servidor Ollama externo ya no aparece ningún puerto usado",
+                "pl": "pakiet npm nie zawiera już manifestu kompilacji Vite (`admin/custom/.vite`)\nPort kontenera Ollama jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie. W przypadku zewnętrznego serwera Ollama żaden port nie jest już wymieniony jako używany",
+                "uk": "пакет npm більше не містить маніфест збірки Vite (`admin/custom/.vite`)\nПорт контейнера Ollama повідомляється js-controller 8, який попереджає, коли порт використовується двічі. З зовнішнім сервером Ollama жодного порту більше не вказано як використовуваний",
+                "zh-cn": "npm 包不再包含 Vite 的构建清单（`admin/custom/.vite`）\n将 Ollama 容器的端口报告给 js-controller 8，当一个端口被两次使用时，它会发出警告。使用外部 Ollama 服务器时，不再将任何端口列为已用端口"
+            },
             "0.1.1": {
                 "en": "The package is published by GitHub Actions with npm provenance (trusted publishing). No functional changes.",
                 "de": "Das Paket wird von GitHub Actions mit npm-Provenance (Trusted Publishing) veröffentlicht. Keine funktionalen Änderungen.",
